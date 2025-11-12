@@ -128,7 +128,7 @@ signet/
 
 ## Key Concepts
 
-### ECDSA and secp256k1
+### [ECDSA and secp256k1](https://xilinx.github.io/Vitis_Libraries/security/2021.2/guide_L1/internals/ecdsa_secp256k1.html?ref=blog.sui.io)
 Ethereum uses the secp256k1 elliptic curve for public key cryptography. Private keys are 256-bit numbers, and public keys are points on the curve.
 
 ### Address Derivation
@@ -137,16 +137,16 @@ Ethereum addresses are derived by:
 2. Hashing with Keccak256
 3. Taking the last 20 bytes
 
-### EIP-191: Signed Data Standard
+### [EIP-191: Signed Data Standard](https://eips.ethereum.org/EIPS/eip-191)
 Messages are prefixed with `\x19Ethereum Signed Message:\n{length}` before signing to prevent transaction replay attacks.
 
-### EIP-55: Checksummed Addresses
+### [EIP-55: Checksummed Addresses](https://eips.ethereum.org/EIPS/eip-55)
 Addresses include mixed-case checksums to prevent typos and improve security.
 
-### BIP39: Mnemonic Phrases
+### [BIP39: Mnemonic Phrases](https://river.com/learn/terms/b/bip-39/)
 Human-readable phrases (12-24 words) that encode a random seed for HD wallets.
 
-### BIP32: Hierarchical Deterministic Wallets
+### [BIP32: Hierarchical Deterministic Wallets](https://en.bitcoin.it/wiki/BIP_0032)
 A system for deriving multiple private keys from a single seed using derivation paths like `m/44'/60'/0'/0/0`.
 
 ### Transaction Types
@@ -209,7 +209,7 @@ This project is designed to teach blockchain protocol engineering concepts:
 - [BIP32 Specification](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki)
 - [EIP-191: Signed Data Standard](https://eips.ethereum.org/EIPS/eip-191)
 - [EIP-1559: Fee Market](https://eips.ethereum.org/EIPS/eip-1559)
-- [Web3 Secret Storage Definition](https://github.com/ethereum/wiki/wiki/Web3-Secret-Storage-Definition)
+- [Web3 Secret Storage Definition](https://ethereum.org/sw/developers/docs/data-structures-and-encoding/web3-secret-storage/)
 
 ## Contributing
 
